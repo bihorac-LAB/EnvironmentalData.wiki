@@ -53,7 +53,7 @@ Alternatively, combine all address components into a single column:
 
 ### Sample Files
 
-- [Multi-column address samples](https://github.com/bihorac-LAB/Exposome/tree/main/Tools/demo/address_files/input)
+- [Address samples](https://github.com/bihorac-LAB/Exposome/tree/main/Tools/demo/address_files/input)
 
 ---
 
@@ -155,7 +155,7 @@ your_project/
 
 Once your input data is prepared:
 
-1. **For CSV inputs (Option 1 & 2)**: Proceed to [Geocoding Setup](Geocoding-Setup.md)
-2. **For OMOP inputs (Option 3)**: Review [Running the Geocoder](Running-the-Geocoder.md#for-omop-input-option-3)
+1. **For CSV inputs (Option 1 & 2)**: Proceed to [Geocoding Setup](https://github.com/bihorac-LAB/Exposome/wiki/Geocoding-Setup)
+2. **For OMOP inputs (Option 3)**: Review [Running the Geocoder](https://github.com/bihorac-LAB/Exposome/wiki/Running-the-Geocoder)
 
-[Return to Home](Home.md)
+[Return to Home](https://github.com/bihorac-LAB/Exposome/wiki/Home)
