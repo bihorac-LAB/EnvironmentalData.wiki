@@ -30,12 +30,12 @@ The Exposome Geocoder Tool is a **reproducible workflow** that:
 
 The geocoding and linkage workflow consists of these main steps:
 
-1. **[Input Preparation](Input-Preparation.md)**: Prepare your address, coordinate, or OMOP data
-2. **[Geocoding Setup](Geocoding-Setup.md)**: Configure Docker and geocoding environment
-3. **[Running the Geocoder](Running-the-Geocoder.md)**: Execute geocoding to generate FIPS codes
-4. **[Understanding Outputs](Understanding-Outputs.md)**: Interpret geocoded results and FIPS codes
-5. **[GIS Linkage](GIS-Linkage.md)**: Link geocoded data with SDoH indices using PostGIS
-6. **[Workflow Integration](Workflow-Integration.md)**: Integrate with OMOP CDM and data platforms
+1. **[Input Preparation](https://github.com/bihorac-LAB/Exposome/wiki/Input-Preparation)**: Prepare your address, coordinate, or OMOP data
+2. **[Geocoding Setup](https://github.com/bihorac-LAB/Exposome/wiki/Geocoding-Setup)**: Configure Docker and geocoding environment
+3. **[Running the Geocoder](https://github.com/bihorac-LAB/Exposome/wiki/Running-the-Geocoder)**: Execute geocoding to generate FIPS codes
+4. **[Understanding Outputs](https://github.com/bihorac-LAB/Exposome/wiki/Understanding-Outputs)**: Interpret geocoded results and FIPS codes
+5. **[GIS Linkage](https://github.com/bihorac-LAB/Exposome/wiki/GIS-Linkage)**: Link geocoded data with SDoH indices using PostGIS
+6. **[Workflow Integration](https://github.com/bihorac-LAB/Exposome/wiki/Workflow-Integration)**: Integrate with OMOP CDM and data platforms
 
 ---
 
