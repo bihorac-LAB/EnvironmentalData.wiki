@@ -30,10 +30,10 @@ The Exposome Geocoder Tool is a **reproducible workflow** that:
 
 The geocoding and linkage workflow consists of these main steps:
 
-1. **[Input Preparation](https://github.com/bihorac-LAB/Exposome/wiki/Input-Preparation)**: Prepare your address, coordinate, or OMOP data
-2. **[Running the Geocoder](https://github.com/bihorac-LAB/Exposome/wiki/Running-the-Geocoder)**: Execute geocoding to generate FIPS codes
-3. **[Understanding Outputs](https://github.com/bihorac-LAB/Exposome/wiki/Understanding-Outputs)**: Interpret geocoded results and FIPS codes
-4. **[GIS Linkage](https://github.com/bihorac-LAB/Exposome/wiki/GIS-Linkage)**: Link geocoded data with SDoH indices using PostGIS
+1. **[Input Preparation](https://github.com/bihorac-LAB/EnvironmentalData/wiki/Input-Preparation)**: Prepare your address, coordinate, or OMOP data
+2. **[Running the Geocoder](https://github.com/bihorac-LAB/EnvironmentalData/wiki/Running-the-Geocoder)**: Execute geocoding to generate FIPS codes
+3. **[Understanding Outputs](https://github.com/bihorac-LAB/EnvironmentalData/wiki/Understanding-Outputs)**: Interpret geocoded results and FIPS codes
+4. **[GIS Linkage](https://github.com/bihorac-LAB/EnvironmentalData/wiki/GIS-Linkage)**: Link geocoded data with SDoH indices using PostGIS
 
 ---
 
@@ -41,7 +41,7 @@ The geocoding and linkage workflow consists of these main steps:
 
 - **[Demo Video - FIPS Generation](https://www.loom.com/share/603607c1365342cb9fb2303566f529cc?sid=81cab3db-8189-4ad4-b1fd-baca7a73bf25)**
 - **[Demo Video - Exposome Linkage](https://www.loom.com/share/bc4097b0d3db4f8f9132a06a49c17e71?sid=ad9671c1-6535-4bc9-b893-7e917efbcf75)**
-- **[Sample Files on GitHub](https://github.com/bihorac-LAB/Exposome/tree/main/Tools/demo)**
+- **[Sample Files on GitHub](https://github.com/bihorac-LAB/EnvironmentalData/tree/main/Tools/demo)**
 
 ---
 
@@ -73,5 +73,5 @@ This workflow uses **two Docker containers**:
 ## Support & Contributing
 
 - **Questions?** Contact: [ic3-center@ufl.edu](mailto:ic3-center@ufl.edu)
-- **Repository**: [https://github.com/bihorac-LAB/Exposome](https://github.com/bihorac-LAB/Exposome)
+- **Repository**: [https://github.com/bihorac-LAB/EnvironmentalData](https://github.com/bihorac-LAB/EnvironmentalData)
 - **License**: MIT License

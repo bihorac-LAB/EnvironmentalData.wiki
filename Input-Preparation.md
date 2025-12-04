@@ -53,7 +53,7 @@ Alternatively, combine all address components into a single column:
 
 ### Sample Files
 
-- [Address samples](https://github.com/bihorac-LAB/Exposome/tree/main/Tools/demo/address_files/input)
+- [Address samples](https://github.com/bihorac-LAB/EnvironmentalData/tree/main/Tools/demo/address_files/input)
 
 ---
 
@@ -74,7 +74,7 @@ If you already have geocoded coordinates, prepare a CSV file with latitude and l
 
 ### Sample Files
 
-- [Coordinate samples](https://github.com/bihorac-LAB/Exposome/tree/main/Tools/demo/latlong_files/input)
+- [Coordinate samples](https://github.com/bihorac-LAB/EnvironmentalData/tree/main/Tools/demo/latlong_files/input)
 
 ---
 
@@ -93,7 +93,7 @@ If you're working with an OMOP Common Data Model database, the geocoder can extr
 
 ### Sample Files
 
-- [OMOP input samples](https://github.com/bihorac-LAB/Exposome/tree/main/Tools/demo/OMOP/input)
+- [OMOP input samples](https://github.com/bihorac-LAB/EnvironmentalData/tree/main/Tools/demo/OMOP/input)
 
 ---
 
@@ -155,7 +155,7 @@ your_project/
 
 Once your input data is prepared:
 
-1. **For CSV inputs (Option 1 & 2)**: Proceed to [Geocoding Setup](https://github.com/bihorac-LAB/Exposome/wiki/Geocoding-Setup)
-2. **For OMOP inputs (Option 3)**: Review [Running the Geocoder](https://github.com/bihorac-LAB/Exposome/wiki/Running-the-Geocoder)
+1. **For CSV inputs (Option 1 & 2)**: Proceed to [Geocoding Setup](https://github.com/bihorac-LAB/EnvironmentalData/wiki/Geocoding-Setup)
+2. **For OMOP inputs (Option 3)**: Review [Running the Geocoder](https://github.com/bihorac-LAB/EnvironmentalData/wiki/Running-the-Geocoder)
 
-[Return to Home](https://github.com/bihorac-LAB/Exposome/wiki/Home)
+[Return to Home](https://github.com/bihorac-LAB/EnvironmentalData/wiki/Home)

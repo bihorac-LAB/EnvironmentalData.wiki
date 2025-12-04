@@ -119,4 +119,4 @@ entity_id,location_id,start_date,end_date,latitude,longitude,fips,variable_id,va
 
 ---
 
-[Return to Home](https://github.com/bihorac-LAB/Exposome/wiki/Home)
+[Return to Home](https://github.com/bihorac-LAB/EnvironmentalData/wiki/Home)

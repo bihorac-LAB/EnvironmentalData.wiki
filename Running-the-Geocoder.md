@@ -135,8 +135,8 @@ You should see:
 
 Once geocoding completes successfully:
 
-1. **Inspect outputs**: See [Understanding Outputs](https://github.com/bihorac-LAB/Exposome/wiki/Understanding-Outputs)
+1. **Inspect outputs**: See [Understanding Outputs](https://github.com/bihorac-LAB/EnvironmentalData/wiki/Understanding-Outputs)
 2. **Validate results**: Check for geocoding quality and completeness
-3. **Proceed to linkage**: If needed, continue to [GIS Linkage](https://github.com/bihorac-LAB/Exposome/wiki/GIS-Linkage)
+3. **Proceed to linkage**: If needed, continue to [GIS Linkage](https://github.com/bihorac-LAB/EnvironmentalData/wiki/GIS-Linkage)
 
 [Return to Home](Home.md)

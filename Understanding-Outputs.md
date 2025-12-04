@@ -36,8 +36,8 @@ ExposomeGeocodingProject/
 
 ### Sample Output Files
 
-- [Address output samples](https://github.com/bihorac-LAB/Exposome/tree/main/Tools/demo/address_files/output)
-- [Coordinate output samples](https://github.com/bihorac-LAB/Exposome/tree/main/Tools/demo/latlong_files/output)
+- [Address output samples](https://github.com/bihorac-LAB/EnvironmentalData/tree/main/Tools/demo/address_files/output)
+- [Coordinate output samples](https://github.com/bihorac-LAB/EnvironmentalData/tree/main/Tools/demo/latlong_files/output)
 
 ---
 
@@ -132,7 +132,7 @@ The geocoder flags known hospital addresses to prevent:
 
 **Expanding hospital detection:**
 
-You can add known hospital addresses to `HOSPITAL_ADDRESSES` in the [`Address_to_FIPS.py`](https://github.com/bihorac-LAB/Exposome/blob/main/Tools/code/Address_to_FIPS.py) script.
+You can add known hospital addresses to `HOSPITAL_ADDRESSES` in the [`Address_to_FIPS.py`](https://github.com/bihorac-LAB/EnvironmentalData/blob/main/Tools/code/Address_to_FIPS.py) script.
 
 **Format requirements:**
 
@@ -169,7 +169,7 @@ output/
 
 ### Sample Output
 
-- [OMOP output samples](https://github.com/bihorac-LAB/Exposome/tree/main/Tools/demo/OMOP/output)
+- [OMOP output samples](https://github.com/bihorac-LAB/EnvironmentalData/tree/main/Tools/demo/OMOP/output)
 
 ### OMOP Data Categorization
 
@@ -195,8 +195,8 @@ output/
 After understanding your outputs:
 
 1. **Data cleaning**: Handle failed or imprecise geocodes
-2. **GIS linkage**: Proceed to [GIS Linkage](https://github.com/bihorac-LAB/Exposome/wiki/GIS-Linkage) to link with SDoH data
+2. **GIS linkage**: Proceed to [GIS Linkage](https://github.com/bihorac-LAB/EnvironmentalData/wiki/GIS-Linkage) to link with SDoH data
 
 ---
 
-[Return to Home](https://github.com/bihorac-LAB/Exposome/wiki/Home)
+[Return to Home](https://github.com/bihorac-LAB/EnvironmentalData/wiki/Home)
